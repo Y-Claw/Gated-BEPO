@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./docs/gigpo/logo-verl-agent.png" alt="Gated-BEPO" width="55%">
-</p>
-
 <h2 align="center">
   <b>Gated-BEPO</b>
 </h2>
