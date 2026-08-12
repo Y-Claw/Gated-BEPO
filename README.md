@@ -1,12 +1,5 @@
 <p align="center">
-  <img src="https://picui.ogmua.cn/s1/2026/08/12/6a7c27477fa59.webp" alt="Gated-BEPO" width="55%">
-</p>
-
-<h2 align="center">
-  <b>Gated-BEPO</b>
-</h2>
-
-<p align="center">
+  <img src="https://picui.ogmua.cn/s1/2026/08/12/6a7c27477fa59.webp" alt="Gated-BEPO"><br>
   <a href="https://arxiv.org/abs/2608.06861">
     <img src="https://img.shields.io/badge/arXiv-Paper-red?style=flat-square&logo=arxiv" alt="arXiv Paper"></a>
   &nbsp;
