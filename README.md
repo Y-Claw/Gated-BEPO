@@ -101,6 +101,18 @@ bash examples/bepo_trainer/run_alfworld.sh \
 
 Set `SKIP_PREPARE=1` and `DATA_DIR=/path/to/parquet/directory` to reuse existing `train.parquet` and `test.parquet` files.
 
+## Evaluation
+
+The release uses the same scripts for training and evaluation. To evaluate a Hugging Face checkpoint on ALFWorld, set `MODEL_PATH` to the checkpoint directory and run
+
+```bash
+MODEL_PATH=/path/to/alfworld-checkpoint \
+  bash examples/bepo_trainer/run_alfworld.sh \
+  trainer.val_only=true trainer.resume_mode=disable
+```
+
+`trainer.val_only=true` runs validation, reports metrics, and exits before training. `trainer.resume_mode=disable` prevents a previous training run from overriding the checkpoint selected by `MODEL_PATH`. For WebShop or Sokoban, use `run_webshop.sh` or `run_sokoban.sh` in the same directory with the corresponding checkpoint and the same two overrides.
+
 ## Project structure
 
 ```text
