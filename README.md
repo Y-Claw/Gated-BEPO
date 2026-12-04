@@ -16,6 +16,10 @@ This repository contains the Gated-BEPO implementation on top of [verl-agent](ht
 
 Read the [Gated-BEPO paper](https://arxiv.org/abs/2608.06861) and download pretrained models and released checkpoints from the [Gated-BEPO collection on Hugging Face](https://huggingface.co/collections/yanhongxi/gated-bepo).
 
+## News
+
+- [2026.12] [Gated-BEPO](https://arxiv.org/abs/2608.06861) accepted at [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)! 🎉🎉🎉
+
 ## How it works
 
 For each rollout group, Gated-BEPO:
