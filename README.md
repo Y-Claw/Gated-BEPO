@@ -117,16 +117,6 @@ MODEL_PATH=/path/to/alfworld-checkpoint \
 
 `trainer.val_only=true` runs validation, reports metrics, and exits before training. `trainer.resume_mode=disable` prevents a previous training run from overriding the checkpoint selected by `MODEL_PATH`. For WebShop or Sokoban, use `run_webshop.sh` or `run_sokoban.sh` in the same directory with the corresponding checkpoint and the same two overrides.
 
-## Project structure
-
-```text
-gigpo/core_bepo.py                 Gated-BEPO estimator
-examples/bepo_trainer/             Minimal training entry points
-tests/test_bepo.py                 Focused CPU tests
-verl/trainer/ppo/ray_trainer.py    Trainer integration
-verl/trainer/config/ppo_trainer.yaml
-```
-
 ## Acknowledgements
 
 This project is built on [verl-agent](https://github.com/langfengQ/verl-agent) and [veRL](https://github.com/volcengine/verl). The included agent environments are adapted from their respective upstream projects, including [ALFWorld](https://github.com/alfworld/alfworld), [WebShop](https://github.com/princeton-nlp/WebShop), and [gym-sokoban](https://github.com/mpSchrader/gym-sokoban).
